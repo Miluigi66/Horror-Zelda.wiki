@@ -1,5 +1,7 @@
 Welcome to the Horror-Zelda wiki!
 
+<small>Yes, we followed the Report questions "to a T" (as see in the main headers)</small>
+
 ## A high-level description of the problem
 The goal of this project was to recreate elements of the original The Legend of Zelda for the Nintendo Entertainment System using an FPGA and Verilog HDL.
 
