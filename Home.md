@@ -1,6 +1,13 @@
 Welcome to the Horror-Zelda wiki!
 
 ## A high-level description of the problem
+The goal of this project was to recreate elements of the original The Legend of Zelda for the Nintendo Entertainment System using an FPGA and Verilog HDL.
+
+Instead of emulating the original NES hardware or running the original game's software, our design implements gameplay systems directly in digital logic. These systems include player movement, collision detection, graphical rendering, enemy behavior, and game-state management.
+
+Due to the scope of the course, the project focuses on a smaller dungeon-based game rather than recreating the entire original game. We designed the game around the visual style and mechanics of the first Zelda dungeon, including multiple connected rooms, enemies, and sword-based combat.
+
+The project also demonstrates several digital-system-design concepts covered in ECE 287, including finite state machines, sequential logic, combinational logic, memory organization, and arithmetic operations.
 
 
 ## Relevant background information to understand the problem and to get more information on the problem
