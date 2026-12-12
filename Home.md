@@ -166,7 +166,7 @@ Click image for Video
   - The monster follows you when to close and loses you when you get to far
 * [1:01 - Exit](https://youtu.be/2cKCvdgaGxI.be?t=1m1s)
   - The player can win the lvl and go to the next one
-* [1:25 - TP cheat(https://youtu.be/2cKCvdgaGxI.be?t=1m25s)
+* [1:25 - TP cheat](https://youtu.be/2cKCvdgaGxI.be?t=1m25s)
   - The player can cheat and tp to spawn OR the next lvl goal room
 * [1:41 - Wall hacks!](https://youtu.be/2cKCvdgaGxI.be?t=1m41s)
   - Who needs walls anyways
