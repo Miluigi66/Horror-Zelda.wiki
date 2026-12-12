@@ -177,3 +177,5 @@ Click image for Video
 ## Citations for which design elements are borrowed from others in and out of the class. Includes links to these users and highlighted code.
 - [Ripped Sprites from the original NES Zelda](https://www.spriters-resource.com/nes/legendofzelda/)
 - [Peter Jamieson](https://projectf.io/posts/fpga-graphics/), For the edit of the VGA driver
+
+* WOrds
