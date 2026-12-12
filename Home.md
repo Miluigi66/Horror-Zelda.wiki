@@ -148,17 +148,30 @@ Overall, the project provided experience designing a larger digital system in wh
 
 ## Pictures and/or movies of your system and design and how it works process - you should include a youtube video of your project demo
 
-[![Look At the video below!](https://github.com/Miluigi66/Horror-Zelda/blob/main/TitleScreen.png)](https://youtu.be/2cKCvdgaGxI.be)
+[![Click for video!](https://github.com/Miluigi66/Horror-Zelda/blob/main/TitleScreen.png)](https://youtu.be/2cKCvdgaGxI.be)
+Click image for Video
 
-
-**Chapters:**
-* [0:00 - Introduction](https://youtu.be)
-  - WORDS
-* [1:15 - Setup & Installation](https://youtu.be)
-* [3:40 - Live Demo](https://youtu.be)
-
-
-
+**Features!!!:**
+* [0:04 - Sword](https://youtu.be/2cKCvdgaGxI.be?t=4s)
+  - This shows off how the sword is omnidirectional 
+* [0:09 - Walk cycle](https://youtu.be/2cKCvdgaGxI.be?t=9s)
+  - Shows off the animation of the walk cycle
+* [0:14 - Death/Damage](https://youtu.be/2cKCvdgaGxI.be?t=14s)
+  - Shows off that the player has a death screen / can die and turns read when he is invincible
+* [0:26 - Static effect of monsters](https://youtu.be/2cKCvdgaGxI.be?t=26s)
+  - Oooooo spookie the monsters has a "scary" static effect!
+* [0:37 - Monster take damage!](https://youtu.be/2cKCvdgaGxI.be?t=37s)
+  - Monsters freeze after taking damage, cool (pun intended)
+* [0:45 - Monster case/lost](https://youtu.be/2cKCvdgaGxI.be?t=45s)
+  - The monster follows you when to close and loses you when you get to far
+* [1:01 - Exit](https://youtu.be/2cKCvdgaGxI.be?t=1m1s)
+  - The player can win the lvl and go to the next one
+* [1:25 - TP cheat(https://youtu.be/2cKCvdgaGxI.be?t=1m25s)
+  - The player can cheat and tp to spawn OR the next lvl goal room
+* [1:41 - Wall hacks!](https://youtu.be/2cKCvdgaGxI.be?t=1m41s)
+  - Who needs walls anyways
+* [2:00 - Pausing](https://youtu.be/2cKCvdgaGxI.be?t=2m)
+  - The game can pa
 
 
 ## Citations for which design elements are borrowed from others in and out of the class. Includes links to these users and highlighted code.
