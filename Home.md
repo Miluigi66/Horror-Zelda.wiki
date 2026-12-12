@@ -150,6 +150,9 @@ Overall, the project provided experience designing a larger digital system in wh
 
 https://youtu.be/2cKCvdgaGxI
 
+[![Watch the video](https://youtu.be/2cKCvdgaGxI)](https://youtu.be/2cKCvdgaGxI)
+
+
 **Chapters:**
 * [0:00 - Introduction](https://youtu.be)
   - WORDS
