@@ -148,8 +148,8 @@ Overall, the project provided experience designing a larger digital system in wh
 
 ## Pictures and/or movies of your system and design and how it works process - you should include a youtube video of your project demo
 
-![Look At the video below!](https://github.com/Miluigi66/Horror-Zelda/blob/main/TitleScreen.png)
-https://youtu.be/2cKCvdgaGxI.be
+[![Look At the video below!](https://github.com/Miluigi66/Horror-Zelda/blob/main/TitleScreen.png)](https://youtu.be/2cKCvdgaGxI.be)
+
 
 **Chapters:**
 * [0:00 - Introduction](https://youtu.be)
