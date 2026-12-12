@@ -51,7 +51,7 @@ All player, monster, and animations are based on said 60/30Hz clock.
 
 ### ["Meat and potatoes"](https://www.paleorunningmomma.com/garlic-butter-steak-bites-and-potatoes-whole30/)
 To describe this nicely we can start at what it does in the first state of the FSM (the largest part)
-(Oh yes, before this (still on the 60Hz/1s clock) ticks/changes if the player should haev invincibility and does the death screen)
+(Oh yes, before this (still on the 60Hz/1s clock) ticks/changes if the player should have invincibility and does the death screen)
  - Checks if the player HP is 0 if so restart at beginning of lvl
  - Spawns the sword (allows it to show based on updated cords) based on player movement keys and stops player moving
  - Checks the collision of all the monster (based on subtracting and seeing if the cords are in a range)
