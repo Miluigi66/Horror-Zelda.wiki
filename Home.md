@@ -36,8 +36,13 @@ There is multiple parts of the main system that all comes together to make this 
     - we need memory
  5. Animation 
     - Uses 60Hz and switches between both walk spites outs depending if the player hold down a button (default is no walk)
- 6. The "meat and potatoes" (Player collision, movement, sword attack, invincibility frames, exits, and cheats)
+ 6. The "meat and potatoes" (Player collision, movement, sword attack, invincibility frames, HP, exits, and cheats)
     - See Player Movement and Collision Detection (below)
+ 7. Exit location spawning
+    - Just checks to see what room it is and allows the VGA to output if it it
+ 8. The monster AI modules
+ 9. Room Geometry (used for collision) 
+ 10. A huge if else statement for what should be displayed if ___ happens or not
 
 ### Timing and Game Updates
 The system is run based on a 60hz clock for all player inputs and a 30hz clock for all monsters. The 30Hz clock is tied directly into the 60Hz one this allow pausing the game (not the back ground processes, EX. graphics) so that all incoming threats/player can't do anything. 
@@ -45,7 +50,17 @@ The system is run based on a 60hz clock for all player inputs and a 30hz clock f
 All player, monster, and animations are based on said 60/30Hz clock.
 
 ### ["Meat and potatoes"](https://www.paleorunningmomma.com/garlic-butter-steak-bites-and-potatoes-whole30/)
-(one last time)
+To describe this nicely we can start at what it does in the first state of the FSM (the largest part)
+(Oh yes, before this (still on the 60Hz/1s clock) ticks/changes if the player should haev invincibility and does the death screen)
+ - Checks if the player HP is 0 if so restart at beginning of lvl
+ - Spawns the sword (allows it to show based on updated cords) based on player movement keys and stops player moving
+ - Checks the collision of all the monster (based on subtracting and seeing if the cords are in a range)
+ - If the player touches an exit and where they should be tp to / increment lvl
+ - See if cheats are enabled 
+   <sub>1. inf hp </sub>
+   <sub>2. tp to a lvl</sub>
+   <sub>3. tp to exit</sub>
+   <sub>4. No collision </sub>
 
 ### Dungeon and Room Design
 
