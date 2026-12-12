@@ -161,7 +161,7 @@ Click image for Video
 * [0:14 - Death/Damage](https://youtu.be/2cKCvdgaGxI.be?t=14s)
   - Shows off that the player has a death screen / can die and turns read when he is invincible
 * [0:26 - Static effect of monsters](https://youtu.be/2cKCvdgaGxI.be?t=26s)
-  - Oooooo spookie the monsters has a "scary" static effect!
+  - Oooooo, spooky! the monsters has a "scary" static effect!
 * [0:37 - Monster take damage!](https://youtu.be/2cKCvdgaGxI.be?t=37s)
   - Monsters freeze after taking damage, cool (pun intended)
 * [0:45 - Monster case/lost](https://youtu.be/2cKCvdgaGxI.be?t=45s)
@@ -173,7 +173,7 @@ Click image for Video
 * [1:41 - Wall hacks!](https://youtu.be/2cKCvdgaGxI.be?t=1m41s)
   - Who needs walls anyways
 * [2:00 - Pausing](https://youtu.be/2cKCvdgaGxI.be?t=2m)
-  - The game can pa
+  - The game can pa (pause)
 
 
 ## Citations for which design elements are borrowed from others in and out of the class. Includes links to these users and highlighted code.
