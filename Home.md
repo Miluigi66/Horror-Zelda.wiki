@@ -62,6 +62,34 @@ To describe this nicely we can start at what it does in the first state of the F
    <sub>3. tp to exit</sub>
    <sub>4. No collision </sub>
 
+Now the collision stuff...
+ 1. Checks to see if the player has moved to the side of the room and if so does something to the player (see EXIT)
+ 2. if not moving rooms checks to see if the player has moved and if so what buttons (up/down and/or left/right this will be important later)
+
+(lots of thens but thats just what hapens each clk cycle [bear](https://upload.wikimedia.org/wikipedia/commons/9/9e/Ours_brun_parcanimalierpyrenees_1.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original) with then then's)
+
+
+Then if the move was horizontal let the wires catch up (wait a clk cycle)
+Then Was it a collision? On ONE side of the player (need to wait another clk cycle)
+Then Wait a clock so wire can catch up
+THEN was it a collision? On OTHER side of the player 
+Then go apply BUT WAIT also is there a move verticaly? if so wait go do it! 
+
+IF verticaly does the same thing as horizontal just more verticaly (besides going to check if horizontal movement)
+ELSE apply the move
+
+Then apply the movement
+
+The movement like this allow the player to slide on walls and not get stuck when they still can move up/down/right/left
+
+(This does horizontal first because it skips the other check (because the player moved horizontal first (if, else)))
+
+Now the EXIT 
+
+It works similar to the collision for movement but tp the player to the other side of the room and updates the muxes that the room has changed to display the new one. 
+
+Goodness that was "filling" (the funny) 
+
 ### Dungeon and Room Design
 
 The dungeon system includes data for 17 mapped rooms. The zeldaRoomGeometry.v module determines the layout of the currently selected room, including its walls, floor tiles, obstacles, and door locations. Instead of storing a completely separate graphical image for every room, the design uses reusable background elements and a compact room-layout memory. The zeldaLevel1Background.v module combines these graphical elements to produce the room background. This approach helps organize the dungeon into reusable components.
