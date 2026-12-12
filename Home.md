@@ -147,7 +147,8 @@ Overall, the project provided experience designing a larger digital system in wh
 
 
 ## Pictures and/or movies of your system and design and how it works process - you should include a youtube video of your project demo
-<video src="https://youtu.be/2cKCvdgaGxI" controls="controls" style="max-width: 730px;"> </video>
+
+https://youtu.be/2cKCvdgaGxI
 
 **Chapters:**
 * [0:00 - Introduction](https://youtu.be)
