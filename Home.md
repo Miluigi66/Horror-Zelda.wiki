@@ -2,6 +2,8 @@ Welcome to the Horror-Zelda wiki!
 
 <sub>Yes, we followed the Report questions "to a T" (as see in the main headers)</sub>
 
+Project split in a sense of Milo: I/O, memory, and game stuff, Leonardo: VGA and graphics
+
 ## A high-level description of the problem
 The goal of this project was to recreate elements of the original The Legend of Zelda for the Nintendo Entertainment System using an FPGA and Verilog HDL.
 
@@ -178,4 +180,10 @@ Click image for Video
 - [Ripped Sprites from the original NES Zelda](https://www.spriters-resource.com/nes/legendofzelda/)
 - [Peter Jamieson](https://projectf.io/posts/fpga-graphics/), For the edit of the VGA driver
 
-* WOrds
+
+- AI use by Milo (Miluigi66)
+  1. Use for making the random_number_generator
+     - Still understood how its made
+  2. Ghost text suggestions (See below how was used)
+     - Used in making better comments: "// Flag to t" then it fills "// Flag to trigger a jump scare when the player dies"
+     - Used to make programing same tasks faster: when doing "else if" statement for monster I needed 3 more and it was faster having it auto fill 3 more same code segments only with some variable name changes EX: monster_ONE_X to monster_TWO_X
